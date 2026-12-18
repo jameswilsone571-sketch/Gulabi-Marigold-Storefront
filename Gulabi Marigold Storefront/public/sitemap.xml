@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Demo sitemap. Replace https://your-domain.com with the business's confirmed production domain before launch. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://your-domain.com/</loc></url>
+  <url><loc>https://your-domain.com/shop</loc></url>
+  <url><loc>https://your-domain.com/about</loc></url>
+  <url><loc>https://your-domain.com/contact</loc></url>
+  <url><loc>https://your-domain.com/gifting</loc></url>
+  <url><loc>https://your-domain.com/faqs</loc></url>
+  <url><loc>https://your-domain.com/delivery</loc></url>
+  <url><loc>https://your-domain.com/returns</loc></url>
+  <url><loc>https://your-domain.com/privacy</loc></url>
+  <url><loc>https://your-domain.com/terms</loc></url>
+</urlset>

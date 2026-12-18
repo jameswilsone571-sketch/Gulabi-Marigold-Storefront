@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Production readiness: add the absolute sitemap URL for the business's own domain.
+# Sitemap: https://your-domain.com/sitemap.xml
